@@ -1,0 +1,8 @@
+{
+  "name": "2027 Printable Gift Calendar Maker",
+  "description": "Create personalized, gift-ready 2027 monthly vector calendars with custom dedications, highlighted milestones, Portrait and Landscape layouts, and curated print themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
