@@ -610,11 +610,11 @@ export default function App() {
 
   const controls = (
     <>
-      {/* 1. Gift Cover & Copy */}
-      <section aria-labelledby="section-gift-copy" className="space-y-3.5">
+      {/* 1. Calendar Layout */}
+      <section aria-labelledby="section-layout" className="space-y-3.5">
         <div className="flex items-center justify-between gap-2">
-          <h2 id="section-gift-copy" className="text-xs font-semibold text-slate-900">
-            1. Gift Cover &amp; Copy
+          <h2 id="section-layout" className="text-xs font-semibold text-slate-900">
+            1. Calendar Layout
           </h2>
           <button
             type="button"
@@ -623,141 +623,6 @@ export default function App() {
           >
             Reset
           </button>
-        </div>
-
-        <label className="flex items-center justify-between gap-3 py-1 cursor-pointer select-none">
-          <span className="min-w-0">
-            <span className="block text-xs font-medium text-slate-800">
-              Include Gift Cover Page
-            </span>
-            <span className="block text-[11px] text-slate-500">
-              {includeCoverPage
-                ? `13 pages total (Cover + Jan–Dec ${year})`
-                : `12 monthly pages only (Jan–Dec ${year})`}
-            </span>
-          </span>
-          <input
-            type="checkbox"
-            checked={includeCoverPage}
-            onChange={(e) => updateFormField('includeCoverPage', e.target.checked)}
-            className="h-4 w-4 rounded border-slate-300 accent-slate-900 cursor-pointer shrink-0"
-          />
-        </label>
-
-        <div className="space-y-1.5">
-          <div className="flex items-center justify-between gap-2">
-            <label htmlFor="calendar-title" className="text-xs font-medium text-slate-700">
-              Calendar Title
-            </label>
-            <span className="text-[11px] text-slate-400 font-mono font-tabular">
-              {title.length}/60
-            </span>
-          </div>
-          <input
-            id="calendar-title"
-            type="text"
-            value={title}
-            maxLength={60}
-            onChange={(e) => updateFormField('title', e.target.value)}
-            placeholder={`${year} Keepsake Calendar`}
-            className="w-full min-h-[40px] px-3 py-2 text-base lg:text-sm text-slate-900 bg-slate-50/70 border border-slate-300 rounded-xl placeholder:text-slate-400 hover:border-slate-400 focus:bg-white focus:border-slate-900 focus:ring-2 focus:ring-slate-900/10 focus:outline-none transition-colors"
-          />
-        </div>
-
-        <div className="space-y-1.5">
-          <div className="flex items-center justify-between gap-2">
-            <label htmlFor="calendar-subtitle" className="text-xs font-medium text-slate-700">
-              Cover Subtitle
-            </label>
-            <span className="text-[11px] text-slate-400 font-mono font-tabular">
-              {subtitle.length}/90
-            </span>
-          </div>
-          <input
-            id="calendar-subtitle"
-            type="text"
-            value={subtitle}
-            maxLength={90}
-            onChange={(e) => updateFormField('subtitle', e.target.value)}
-            placeholder="A Year of Bright Days & Meaningful Moments"
-            className="w-full min-h-[40px] px-3 py-2 text-base lg:text-sm text-slate-900 bg-slate-50/70 border border-slate-300 rounded-xl placeholder:text-slate-400 hover:border-slate-400 focus:bg-white focus:border-slate-900 focus:ring-2 focus:ring-slate-900/10 focus:outline-none transition-colors"
-          />
-        </div>
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <div className="space-y-1.5">
-            <div className="flex items-center justify-between gap-2">
-              <label htmlFor="gift-recipient" className="text-xs font-medium text-slate-700">
-                For (Recipient)
-              </label>
-              <span className="text-[11px] text-slate-400 font-mono font-tabular">
-                {recipientName.length}/48
-              </span>
-            </div>
-            <input
-              id="gift-recipient"
-              type="text"
-              value={recipientName}
-              maxLength={48}
-              onChange={(e) => updateFormField('recipientName', e.target.value)}
-              placeholder="e.g. Claire & Daniel"
-              className="w-full min-h-[40px] px-3 py-2 text-base lg:text-sm text-slate-900 bg-slate-50/70 border border-slate-300 rounded-xl placeholder:text-slate-400 hover:border-slate-400 focus:bg-white focus:border-slate-900 focus:ring-2 focus:ring-slate-900/10 focus:outline-none transition-colors"
-            />
-          </div>
-
-          <div className="space-y-1.5">
-            <div className="flex items-center justify-between gap-2">
-              <label htmlFor="gift-sender" className="text-xs font-medium text-slate-700">
-                From (Sender)
-              </label>
-              <span className="text-[11px] text-slate-400 font-mono font-tabular">
-                {senderName.length}/48
-              </span>
-            </div>
-            <input
-              id="gift-sender"
-              type="text"
-              value={senderName}
-              maxLength={48}
-              onChange={(e) => updateFormField('senderName', e.target.value)}
-              placeholder="e.g. The Miller Family"
-              className="w-full min-h-[40px] px-3 py-2 text-base lg:text-sm text-slate-900 bg-slate-50/70 border border-slate-300 rounded-xl placeholder:text-slate-400 hover:border-slate-400 focus:bg-white focus:border-slate-900 focus:ring-2 focus:ring-slate-900/10 focus:outline-none transition-colors"
-            />
-          </div>
-        </div>
-
-        <div className="space-y-1.5">
-          <div className="flex items-center justify-between gap-2">
-            <label htmlFor="gift-dedication" className="text-xs font-medium text-slate-700">
-              Personal Dedication Note
-            </label>
-            <span className="text-[11px] text-slate-400 font-mono font-tabular">
-              {dedicationNote.length}/160
-            </span>
-          </div>
-          <textarea
-            id="gift-dedication"
-            rows={2}
-            value={dedicationNote}
-            maxLength={160}
-            onChange={(e) => updateFormField('dedicationNote', e.target.value)}
-            placeholder="Write a warm note for the gift cover page..."
-            className="w-full px-3 py-2 text-base lg:text-sm text-slate-900 bg-slate-50/70 border border-slate-300 rounded-xl placeholder:text-slate-400 hover:border-slate-400 focus:bg-white focus:border-slate-900 focus:ring-2 focus:ring-slate-900/10 focus:outline-none transition-colors resize-none leading-relaxed"
-          />
-        </div>
-      </section>
-
-      <div className="border-t border-slate-100" />
-
-      {/* 2. Calendar Layout */}
-      <section aria-labelledby="section-layout" className="space-y-3.5">
-        <div className="flex items-center justify-between gap-2">
-          <h2 id="section-layout" className="text-xs font-semibold text-slate-900">
-            2. Calendar Layout
-          </h2>
-          <span className="text-[11px] text-slate-500 font-tabular whitespace-nowrap">
-            {pageCount} pages
-          </span>
         </div>
 
         {/* Calendar Year Stepper & Direct Input (1900–2100) */}
@@ -913,6 +778,141 @@ export default function App() {
               className="h-4 w-4 rounded border-slate-300 accent-slate-900 cursor-pointer shrink-0"
             />
           </label>
+        </div>
+      </section>
+
+      <div className="border-t border-slate-100" />
+
+      {/* 2. Gift Cover & Copy */}
+      <section aria-labelledby="section-gift-copy" className="space-y-3.5">
+        <div className="flex items-center justify-between gap-2">
+          <h2 id="section-gift-copy" className="text-xs font-semibold text-slate-900">
+            2. Gift Cover &amp; Copy
+          </h2>
+          <span className="text-[11px] text-slate-500 font-tabular whitespace-nowrap">
+            {pageCount} pages
+          </span>
+        </div>
+
+        <label className="flex items-center justify-between gap-3 py-1 cursor-pointer select-none">
+          <span className="min-w-0">
+            <span className="block text-xs font-medium text-slate-800">
+              Include Gift Cover Page
+            </span>
+            <span className="block text-[11px] text-slate-500">
+              {includeCoverPage
+                ? `13 pages total (Cover + Jan–Dec ${year})`
+                : `12 monthly pages only (Jan–Dec ${year})`}
+            </span>
+          </span>
+          <input
+            type="checkbox"
+            checked={includeCoverPage}
+            onChange={(e) => updateFormField('includeCoverPage', e.target.checked)}
+            className="h-4 w-4 rounded border-slate-300 accent-slate-900 cursor-pointer shrink-0"
+          />
+        </label>
+
+        <div className="space-y-1.5">
+          <div className="flex items-center justify-between gap-2">
+            <label htmlFor="calendar-title" className="text-xs font-medium text-slate-700">
+              Calendar Title
+            </label>
+            <span className="text-[11px] text-slate-400 font-mono font-tabular">
+              {title.length}/60
+            </span>
+          </div>
+          <input
+            id="calendar-title"
+            type="text"
+            value={title}
+            maxLength={60}
+            onChange={(e) => updateFormField('title', e.target.value)}
+            placeholder={`${year} Keepsake Calendar`}
+            className="w-full min-h-[40px] px-3 py-2 text-base lg:text-sm text-slate-900 bg-slate-50/70 border border-slate-300 rounded-xl placeholder:text-slate-400 hover:border-slate-400 focus:bg-white focus:border-slate-900 focus:ring-2 focus:ring-slate-900/10 focus:outline-none transition-colors"
+          />
+        </div>
+
+        <div className="space-y-1.5">
+          <div className="flex items-center justify-between gap-2">
+            <label htmlFor="calendar-subtitle" className="text-xs font-medium text-slate-700">
+              Cover Subtitle
+            </label>
+            <span className="text-[11px] text-slate-400 font-mono font-tabular">
+              {subtitle.length}/90
+            </span>
+          </div>
+          <input
+            id="calendar-subtitle"
+            type="text"
+            value={subtitle}
+            maxLength={90}
+            onChange={(e) => updateFormField('subtitle', e.target.value)}
+            placeholder="A Year of Bright Days & Meaningful Moments"
+            className="w-full min-h-[40px] px-3 py-2 text-base lg:text-sm text-slate-900 bg-slate-50/70 border border-slate-300 rounded-xl placeholder:text-slate-400 hover:border-slate-400 focus:bg-white focus:border-slate-900 focus:ring-2 focus:ring-slate-900/10 focus:outline-none transition-colors"
+          />
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div className="space-y-1.5">
+            <div className="flex items-center justify-between gap-2">
+              <label htmlFor="gift-recipient" className="text-xs font-medium text-slate-700">
+                For (Recipient)
+              </label>
+              <span className="text-[11px] text-slate-400 font-mono font-tabular">
+                {recipientName.length}/48
+              </span>
+            </div>
+            <input
+              id="gift-recipient"
+              type="text"
+              value={recipientName}
+              maxLength={48}
+              onChange={(e) => updateFormField('recipientName', e.target.value)}
+              placeholder="e.g. Claire & Daniel"
+              className="w-full min-h-[40px] px-3 py-2 text-base lg:text-sm text-slate-900 bg-slate-50/70 border border-slate-300 rounded-xl placeholder:text-slate-400 hover:border-slate-400 focus:bg-white focus:border-slate-900 focus:ring-2 focus:ring-slate-900/10 focus:outline-none transition-colors"
+            />
+          </div>
+
+          <div className="space-y-1.5">
+            <div className="flex items-center justify-between gap-2">
+              <label htmlFor="gift-sender" className="text-xs font-medium text-slate-700">
+                From (Sender)
+              </label>
+              <span className="text-[11px] text-slate-400 font-mono font-tabular">
+                {senderName.length}/48
+              </span>
+            </div>
+            <input
+              id="gift-sender"
+              type="text"
+              value={senderName}
+              maxLength={48}
+              onChange={(e) => updateFormField('senderName', e.target.value)}
+              placeholder="e.g. The Miller Family"
+              className="w-full min-h-[40px] px-3 py-2 text-base lg:text-sm text-slate-900 bg-slate-50/70 border border-slate-300 rounded-xl placeholder:text-slate-400 hover:border-slate-400 focus:bg-white focus:border-slate-900 focus:ring-2 focus:ring-slate-900/10 focus:outline-none transition-colors"
+            />
+          </div>
+        </div>
+
+        <div className="space-y-1.5">
+          <div className="flex items-center justify-between gap-2">
+            <label htmlFor="gift-dedication" className="text-xs font-medium text-slate-700">
+              Personal Dedication Note
+            </label>
+            <span className="text-[11px] text-slate-400 font-mono font-tabular">
+              {dedicationNote.length}/160
+            </span>
+          </div>
+          <textarea
+            id="gift-dedication"
+            rows={2}
+            value={dedicationNote}
+            maxLength={160}
+            onChange={(e) => updateFormField('dedicationNote', e.target.value)}
+            placeholder="Write a warm note for the gift cover page..."
+            className="w-full px-3 py-2 text-base lg:text-sm text-slate-900 bg-slate-50/70 border border-slate-300 rounded-xl placeholder:text-slate-400 hover:border-slate-400 focus:bg-white focus:border-slate-900 focus:ring-2 focus:ring-slate-900/10 focus:outline-none transition-colors resize-none leading-relaxed"
+          />
         </div>
       </section>
 

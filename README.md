@@ -36,8 +36,8 @@ Design a thoughtful, personalized 12-month calendar for any year (1900–2100) r
 
 ## How to Use
 
-1. **Personalize Your Gift Cover & Copy** — Under **1. Gift Cover & Copy**, choose whether to **Include Gift Cover Page**, enter your **Calendar Title**, **Cover Subtitle**, **For (Recipient)**, **From (Sender)**, and **Personal Dedication Note** (or click **Reset** anytime to restore defaults).
-2. **Choose Year & Calendar Layout** — Under **2. Calendar Layout**, pick any **Calendar Year** (1900–2100) using the `−` / `+` buttons or typing directly, choose **Portrait (Wall)** or **Landscape (Desk)**, select **Sunday** or **Monday** week start, and toggle **Show US Federal Holidays** and **Include Monthly Notes & Highlights Area**.
+1. **Choose Year & Calendar Layout** — Under **1. Calendar Layout**, pick any **Calendar Year** (1900–2100) using the `−` / `+` buttons or typing directly, choose **Portrait (Wall)** or **Landscape (Desk)**, select **Sunday** or **Monday** week start, and toggle **Show US Federal Holidays** and **Include Monthly Notes & Highlights Area** (or click **Reset** anytime to restore defaults).
+2. **Personalize Your Gift Cover & Copy** — Under **2. Gift Cover & Copy**, choose whether to **Include Gift Cover Page**, enter your **Calendar Title**, **Cover Subtitle**, **For (Recipient)**, **From (Sender)**, and **Personal Dedication Note**.
 3. **Add Important Dates** — Under **3. Important Dates**, select the month, day, and category (**Birthday**, **Anniversary**, or **Special**), type a short label, and click **Add**. Added dates immediately highlight on the corresponding calendar pages.
 4. **Pick a Print Theme & Paper Size** — Select **Ink Saver**, **Classic Editorial**, **Warm Terracotta**, or **Botanical Line** under **4. Print Themes**, switch between **US Letter** and **A4** in the top bar, and inspect your sheets using **Fit / 75% / 100% / 125%** zoom.
 5. **Download & Print** — Click **Download Vector PDF** to save your multi-page calendar, then print at 100% scale ("Actual Size") on 32–80 lb (120–220 gsm) matte paper or cardstock.
@@ -61,7 +61,7 @@ Leap-day milestones remain safely saved in your **Important Dates** list (marked
 With **Include Gift Cover Page** enabled (default), your PDF contains **13 pages** (1 personalized Gift Cover Page plus January–December). Unchecking the cover option exports **12 pages** (January–December only).
 
 ### Can I print this calendar in both Portrait and Landscape?
-Yes. Toggle **Portrait (Wall)** or **Landscape (Desk)** under **2. Calendar Layout**. The live preview and exported vector PDF automatically update to exact US Letter or A4 dimensions in your chosen orientation.
+Yes. Toggle **Portrait (Wall)** or **Landscape (Desk)** under **1. Calendar Layout**. The live preview and exported vector PDF automatically update to exact US Letter or A4 dimensions in your chosen orientation.
 
 ### Can I preview Pro themes before upgrading?
 Yes. You can switch between **Classic Editorial**, **Warm Terracotta**, and **Botanical Line**, customize all text and dates, and inspect every page freely in the live preview before choosing to download with Pro access—or select **Ink Saver** for free export.
