@@ -1209,7 +1209,7 @@ export default function App() {
 
   return (
     <WorkspaceLayout
-      toolTitle="Printable Gift Calendar"
+      toolTitle="Printable Gift Calendar Maker"
       toolSubtitle="Personalized 12-month vector calendar for US Letter & A4"
       paper={orientedPaper}
       pageCount={pageCount}
