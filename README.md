@@ -1,3 +1,5 @@
+> This project is a branch tool of **[Print-Ready Tools: Turn Any Idea Into a Form-based Vector PDF Generator](https://printreadytool.com/)**. Visit [https://printreadytool.com/](https://printreadytool.com/) to explore more Form-based and Vector-based PDF Generators.
+
 # Printable Gift Calendar Maker
 
 Design a thoughtful, personalized 12-month calendar for any year (1900–2100) right from your browser—no design software required. **Printable Gift Calendar Maker** lets you add a dedicated Gift Cover Page with custom recipient and sender dedications, highlight family birthdays and anniversaries directly on the monthly calendar grid, switch between Portrait and Landscape layouts on US Letter or A4 paper, and export a 100% vector PDF built for sharp home or print-shop gifting.
